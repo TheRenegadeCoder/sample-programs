@@ -21,6 +21,12 @@ here are some helpful links:
 - [News][sample-programs-news-series]: a series of articles about what's happening in the repo
 - [Template][sample-programs-template]: a template repo, so you can create your own collection
 
+Try the Baklava example in Python to see a diamond printed using loops.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/TheRenegadeCoder/sample-programs?entrypoint=archive/p/python/baklava.py)
+
 ## Support
 
 Sample Programs in Every Language is a project run by myself, Jeremy Grifski, as 
