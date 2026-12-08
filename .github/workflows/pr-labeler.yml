@@ -16,7 +16,7 @@ jobs:
     steps:
     - uses: actions/checkout@v6
       with:
-        fetch-depth: 2
+        ref: ${{ github.event.pull_request.base.sha }}
 
     - name: Read repo config
       uses: Elisity/action-read-yaml@v0.2
